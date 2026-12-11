@@ -1,0 +1,31 @@
+.diag-page { padding-block-start: 18px; }
+.diag-panel { min-width: 0; margin-block: 14px; overflow-wrap: anywhere; }
+.diag-panel h2 { margin-bottom: 10px; }
+.diag-filters { display: grid; grid-template-columns: minmax(9rem, 2fr) minmax(6rem, 1fr) minmax(7rem, 1fr) auto; align-items: end; gap: 10px; }
+.diag-filters .admin-field, .diag-filters :is(input, select) { min-width: 0; width: 100%; }
+.diag-results { margin-top: 16px; font-size: .9rem; }
+.diag-reset { margin-top: 10px; }
+.diag-cluster-filter { border: 0; padding: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: .18em; cursor: pointer; }
+.diag-pager { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.diag-pager span, .diag-note, .diag-sources, .diag-uid, .diag-rows :is(small, time) { color: var(--muted); }
+.diag-note, .diag-uid, .diag-sources { margin-block: 6px; font-size: .85rem; }
+.diag-uid { font-family: var(--mono); }
+.diag-sources summary { cursor: pointer; width: fit-content; }
+.diag-sources ul { padding-inline-start: 1.25rem; }
+.diag-rows { margin: 8px 0 0; padding: 0; list-style: none; }
+.diag-rows li { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; padding-block: 10px; border-top: 1px solid var(--line); }
+.diag-rows li > *, .diag-values > * { min-width: 0; }
+.diag-rows strong, .diag-rows a { font-size: .95rem; font-weight: 600; }
+.diag-rows small { display: block; margin-top: 2px; }
+.diag-rows :is(small, span, time) { font-size: .81rem; }
+.diag-panel a, .diag-page > .admin-toolbar a { color: var(--ink); text-underline-offset: .18em; }
+.diag-values { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-block: 12px; border-block: 1px solid var(--line); }
+.diag-values dt { color: var(--muted); font-size: .8rem; }
+.diag-values dd { margin-top: 2px; text-align: start; font-size: .95rem; font-weight: 600; }
+@media (max-width: 44rem) {
+  .diag-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .diag-filters button { justify-self: start; }
+}
+@media (max-width: 28rem) {
+  .diag-filters { grid-template-columns: minmax(0, 1fr); }
+}

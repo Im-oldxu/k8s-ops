@@ -1,0 +1,38 @@
+.identity-tabs, .identity-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+
+.identity-admin > .admin-toolbar { margin-block-start: 22px; }
+.identity-admin .admin-panel > .admin-toolbar { margin-block-end: 16px; }
+.identity-admin .admin-form > button { justify-self: start; }
+.identity-table-scroll { max-width: 100%; overflow-x: auto; }
+.identity-admin .admin-table th[scope="row"] { text-align: start; overflow-wrap: anywhere; }
+.identity-group-names { display: grid; gap: .15rem; margin: 0; padding: 0; list-style: none; overflow-wrap: anywhere; }
+.identity-confirm span { flex-basis: 100%; }
+.identity-admin h3 { margin: 1.25rem 0 .5rem; font-size: 1rem; }
+.identity-member-form { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.delegation-targets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 16px; }
+.group-scopes, .my-scopes { border-top: 1px solid var(--hair); margin-top: 1.5rem; padding-top: 1rem; }
+.group-scopes h3, .my-scopes h2 { margin: 0; font-size: 1rem; }
+.my-scopes { margin-bottom: 1rem; }
+.my-scopes .admin-toolbar { margin-bottom: .75rem; }
+.identity-admin .scope-form { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); align-items: end; }
+.identity-admin .scope-form > button { min-height: 42px; }
+.scope-list { list-style: none; padding: 0; margin: .75rem 0 0; }
+.scope-list li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding: .65rem 0; border-top: 1px solid var(--hair); overflow-wrap: anywhere; }
+.scope-list p, .scope-list small { margin: .15rem 0 0; color: var(--muted); font-family: var(--mono); }
+.scope-rights { color: var(--muted); font-size: .85rem; }
+
+@media (max-width: 36rem) {
+  .identity-admin .admin-table, .identity-admin tbody { display: block; }
+  .identity-admin thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .identity-admin tbody tr { display: grid; gap: .45rem; padding-block: .85rem; border-top: 1px solid var(--hair); }
+  .identity-admin .admin-table tbody :is(th, td) { border: 0; padding: 0; }
+  .identity-admin .admin-table th[scope="row"] { color: var(--ink); font-size: 1rem; }
+  .identity-admin .admin-table td { display: grid; grid-template-columns: 5rem minmax(0, 1fr); align-items: baseline; }
+  .identity-admin td::before { content: attr(data-label); color: var(--muted); font-size: 13px; }
+  .identity-admin td > button { justify-self: start; }
+}

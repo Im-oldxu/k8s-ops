@@ -1,0 +1,29 @@
+// 由 tools/schema/generate.py 从 kube-apiserver 的 OpenAPI v3 生成。
+export type Schema = {
+  type?: 'object' | 'array' | 'string' | 'number' | 'integer' | 'boolean'
+  ref?: string
+  properties?: Record<string, Schema>
+  required?: string[]
+  items?: Schema
+  additionalProperties?: Schema
+  format?: string
+  enum?: string[]
+  description?: string
+  intOrString?: boolean
+  oneOf?: Schema[]
+}
+
+// 只解析当前节点。局部 properties 和 description 优先，用返回值枚举可编辑字段、读取提示。
+export function resolveSchema(s: Schema): Schema {
+  if (!s.ref) return s
+  const seen = new Set<string>()
+  while (s.ref) {
+    const { ref, ...local } = s
+    if (!Object.hasOwn(schemas, ref)) throw new Error(`找不到 OpenAPI 模型 ${ref}`)
+    if (seen.has(ref)) throw new Error(`OpenAPI 模型引用成环 ${ref}`)
+    seen.add(ref)
+    const target: Schema = schemas[ref]
+    s = Object.keys(local).length ? { ...target, ...local } : target
+  }
+  return s
+}

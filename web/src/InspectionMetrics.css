@@ -1,0 +1,26 @@
+.inspection-metrics .admin-button { display: inline-flex; align-items: center; gap: .4rem; }
+.inspection-metrics-controls, .inspection-metrics-cards { display: grid; gap: .75rem; }
+.inspection-metrics-controls { grid-template-columns: minmax(11rem, 1fr) minmax(0, 2fr); margin-block-end: 1rem; }
+.inspection-metrics-controls :is(label, select) { min-width: 0; max-width: 100%; }
+.inspection-metrics-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.inspection-metrics-card h3 { margin: 0; color: var(--muted); font: 500 .86rem/1.5 var(--sans); }
+.inspection-metrics-value { display: block; margin-block: .35rem; font-size: 1.65rem; font-variant-numeric: tabular-nums; }
+.inspection-metrics-reading, .inspection-metrics-trend output, .inspection-metrics-empty, .inspection-metrics-note {
+  color: var(--muted); font-size: .77rem; overflow-wrap: anywhere;
+}
+.inspection-metrics-reading { min-height: 2.5rem; }
+.inspection-metrics-trend, .inspection-metrics-note, .inspection-metrics-empty { margin: .8rem 0 0; }
+.inspection-metrics-trend { border-top: 1px solid var(--line); padding-top: .7rem; color: var(--ink); }
+.inspection-metrics-trend :is(figcaption, label), .inspection-metrics-axis { display: flex; justify-content: space-between; gap: .4rem; font-size: .77rem; }
+.inspection-metrics-trend :is(label, span), .inspection-metrics-axis { color: var(--muted); }
+.inspection-metrics-trend svg { display: block; width: 100%; height: 5.5rem; margin-top: .4rem; color: var(--rail); }
+.inspection-metrics-trend svg path { fill: none; vector-effect: non-scaling-stroke; }
+.inspection-metrics-grid { stroke: var(--line); }
+.inspection-metrics-line { stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+.inspection-metrics-trend circle { fill: currentColor; }
+.inspection-metrics-axis { font: .65rem/1.4 var(--mono); margin-bottom: .65rem; }
+.inspection-metrics-trend input { width: 100%; margin: 0; accent-color: var(--rail); }
+.inspection-metrics-trend output { display: block; font-variant-numeric: tabular-nums; }
+@media (max-width: 44rem) {
+  .inspection-metrics-cards, .inspection-metrics-controls { grid-template-columns: minmax(0, 1fr); }
+}

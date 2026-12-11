@@ -1,0 +1,81 @@
+name: kubeatlas
+
+x-common: &common
+  image: ${KUBEATLAS_IMAGE:?set the verified image reference}
+  pull_policy: never
+  user: "65532:65532"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+
+x-data: &data
+  type: bind
+  source: ${KUBEATLAS_DATA:-${KUBEATLAS_HOME:?set absolute deployment path}/data}
+  target: /data
+  bind: {create_host_path: false}
+x-key: &key
+  type: bind
+  source: ${KUBEATLAS_HOME}/private/master.key
+  target: /run/kubeatlas/master.key
+  read_only: true
+  bind: {create_host_path: false}
+x-backups: &backups
+  type: bind
+  source: ${KUBEATLAS_HOME}/backups
+  target: /backups
+  bind: {create_host_path: false}
+
+services:
+  app:
+    <<: *common
+    restart: unless-stopped
+    stop_grace_period: 45s
+    ports: ["${KUBEATLAS_BIND:-127.0.0.1}:${KUBEATLAS_PORT:-8443}:8443"]
+    volumes:
+      - *data
+      - type: bind
+        source: ${KUBEATLAS_HOME}/private
+        target: /run/kubeatlas
+        read_only: true
+        bind: {create_host_path: false}
+    command:
+      - -listen
+      - ":8443"
+      - -data-dir
+      - /data
+      - -tls-cert
+      - /run/kubeatlas/tls.crt
+      - -tls-key
+      - /run/kubeatlas/tls.key
+      - -master-key-file
+      - /run/kubeatlas/master.key
+      - -bootstrap-token-file
+      - /run/kubeatlas/bootstrap.token
+      - -cluster-cidrs
+      - "${KUBEATLAS_CLUSTER_CIDRS:-}"
+      - -audit-retention
+      - "${KUBEATLAS_AUDIT_RETENTION:-0}"
+      - -release-retention
+      - "${KUBEATLAS_RELEASE_RETENTION:-0}"
+
+  backup:
+    <<: *common
+    profiles: [maintenance]
+    network_mode: none
+    volumes: [*data, *key, *backups]
+    command: [maintenance, backup, -data-dir, /data, -out, /backups]
+
+  recovery:
+    <<: *common
+    profiles: [maintenance]
+    network_mode: none
+    volumes:
+      - *key
+      - <<: *backups
+        read_only: true
+      - type: bind
+        source: ${KUBEATLAS_HOME}/restores
+        target: /restores
+        bind: {create_host_path: false}
+    working_dir: /
+    command: [maintenance, restore, -help]

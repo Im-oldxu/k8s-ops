@@ -1,0 +1,55 @@
+.release-page { padding-top: 18px; overflow-wrap: anywhere; }
+.release-page .admin-panel { min-width: 0; }
+.release-page :is(h2, h3) { margin: 0; }
+.release-page h3 { font-size: 1rem; }
+.release-page small { color: var(--muted); font-size: .8rem; font-weight: 450; }
+.release-page a { color: var(--ink); text-underline-offset: .2em; }
+.release-actions, .release-row-head { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .8rem; }
+.release-nav { justify-content: flex-end; }
+.release-page .admin-button[aria-pressed="true"] { border-color: var(--rail); background: var(--ground); font-weight: 700; }
+.release-fields { min-inline-size: 0; margin: 0; border: 0; padding: 0; }
+.release-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.release-wide { grid-column: 1 / -1; }
+.release-stack, .release-manifest-input { display: grid; gap: 14px; }
+.release-targets, .release-rows { margin: .75rem 0 0; padding: 0; list-style: none; }
+.release-targets > li, .release-rows > li, .release-access { border-top: 1px solid var(--line); padding-block: .85rem; }
+.release-targets > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: .5rem 1rem; }
+.release-targets > li:last-child, .release-rows > li:last-child, .release-access:last-child { padding-bottom: 0; }
+.release-check { display: inline-flex; align-items: baseline; gap: .55rem; font-size: .95rem; cursor: pointer; min-width: 0; }
+.release-check input { flex: none; accent-color: var(--rail); }
+.release-access { margin-top: .5rem; }
+.release-access .release-stack { margin-top: .8rem; }
+.release-options summary { color: var(--ink); cursor: pointer; font-size: .88rem; width: fit-content; }
+.release-options[open] > .release-grid { margin-top: .7rem; }
+.release-manifest-input { gap: .45rem; min-width: 0; }
+.release-manifest-input textarea, .release-code { font: 400 .85rem/1.55 var(--mono); tab-size: 2; }
+.release-file { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; color: var(--muted); font-size: .82rem; }
+.release-file input { font-size: inherit; min-width: 0; max-width: 100%; }
+.release-file input::file-selector-button { background: var(--paper); border: 1px solid var(--hair); color: var(--ink); border-radius: 5px; padding: .3rem .5rem; cursor: pointer; }
+.release-empty { margin-block: 1rem; color: var(--muted); }
+.release-group { margin: 1.1rem 0; }
+.release-row-head { justify-content: space-between; }
+.release-rows > li { display: grid; justify-items: start; gap: .45rem; }
+.release-rows > li > :is(.release-row-head, .admin-field, .release-manifest-input, details) { width: 100%; }
+.release-namespace { max-width: 27rem; }
+.release-status { padding: .15rem .55rem; border-radius: 5px; background: var(--ground); font-size: .8rem; font-weight: 600; }
+.release-status[data-tone="ok"] { background: #e8f4ed; color: #226e59; }
+.release-status[data-tone="warn"] { background: #fbede4; color: #833923; }
+.release-reason, .release-progress { font-size: .9rem; }
+.release-reason { color: #833923; }
+.release-code { margin: .5rem 0 0; padding: .75rem; background: var(--ground); border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.release-counts { display: grid; gap: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); margin: 1rem 0; padding: .8rem 0; }
+.release-counts dt { font-size: .8rem; color: var(--muted); }
+.release-counts dd { text-align: start; font: 600 1.4rem/1.6 var(--mono); }
+.release-table { margin: .85rem 0; }
+.release-table th[scope="row"] { color: var(--ink); font-size: .9rem; }
+@media (max-width: 40rem) {
+  .release-grid, .release-targets > li { grid-template-columns: minmax(0, 1fr); }
+  .release-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .release-table :is(table, tbody, tr) { display: block; }
+  .release-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .release-table tbody tr { display: grid; gap: .3rem; padding: .7rem 0; border-top: 1px solid var(--hair); }
+  .release-table .admin-table tbody :is(th, td) { padding: 0; border: 0; }
+  .release-table td { display: grid; grid-template-columns: 5rem minmax(0, 1fr); }
+  .release-table td::before { content: attr(data-label); color: var(--muted); font-size: .8rem; }
+}

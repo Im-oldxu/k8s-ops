@@ -1,0 +1,448 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false" pages="3">
+  <diagram id="mvp-system" name="系统分层">
+    <mxGraphModel dx="1024" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1024" pageHeight="704" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mvp-system-paper" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=none;locked=1;deletable=0;selectable=0;rounded=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1024" height="704" />
+        </mxCell>
+        <mxCell id="mvp-system-title" value="平台分层与数据归属" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="30" y="19" width="819" height="42" />
+        </mxCell>
+        <mxCell id="mvp-system-caption" value="浏览器经同一入口访问平台。平台保存运维记录，各集群提供资源的实际状态。" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="32" y="66" width="960" height="25" />
+        </mxCell>
+        <mxCell id="mvp-system-stage" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E4F3EF;strokeColor=none;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="882" y="28" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-system-stage-label" value="MVP 规划" style="text;html=0;spacing=0;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#126657;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-stage" connectable="0">
+          <mxGeometry as="geometry" x="0" y="0" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-system-client-layer" value="浏览器" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#496373;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="36" y="119" width="150" height="30" />
+        </mxCell>
+        <mxCell id="mvp-system-web" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="200" y="107" width="786" height="58" />
+        </mxCell>
+        <mxCell id="mvp-system-web-title" value="React / TypeScript" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-web" connectable="0">
+          <mxGeometry as="geometry" x="15" y="0" width="265" height="58" />
+        </mxCell>
+        <mxCell id="mvp-system-web-detail" value="集群巡检、应用排障和发布结果" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-web" connectable="0">
+          <mxGeometry as="geometry" x="285" y="0" width="491" height="58" />
+        </mxCell>
+        <mxCell id="mvp-system-service" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#F5F8FA;strokeColor=#B5C8D2;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="26" y="209" width="972" height="342" />
+        </mxCell>
+        <mxCell id="mvp-system-service-label" value="管理服务 · 单个 Go 进程" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-service" connectable="0">
+          <mxGeometry as="geometry" x="18" y="9" width="400" height="27" />
+        </mxCell>
+        <mxCell id="mvp-system-entry-layer" value="请求入口" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-service" connectable="0">
+          <mxGeometry as="geometry" x="18" y="53" width="145" height="40" />
+        </mxCell>
+        <mxCell id="mvp-system-http" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#C2D1D8;" vertex="1" parent="mvp-system-service" connectable="1">
+          <mxGeometry as="geometry" x="174" y="50" width="786" height="48" />
+        </mxCell>
+        <mxCell id="mvp-system-http-title" value="同源 HTTP 服务" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-http" connectable="0">
+          <mxGeometry as="geometry" x="15" y="0" width="265" height="48" />
+        </mxCell>
+        <mxCell id="mvp-system-http-detail" value="会话识别、业务请求和容器日志流" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-http" connectable="0">
+          <mxGeometry as="geometry" x="285" y="0" width="489" height="48" />
+        </mxCell>
+        <mxCell id="mvp-system-domain-layer" value="业务模块" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-service" connectable="0">
+          <mxGeometry as="geometry" x="18" y="149" width="145" height="40" />
+        </mxCell>
+        <mxCell id="mvp-system-modules" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#B5C8D2;" vertex="1" parent="mvp-system-service" connectable="1">
+          <mxGeometry as="geometry" x="174" y="128" width="786" height="103" />
+        </mxCell>
+        <mxCell id="mvp-system-identity" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-system-modules" connectable="1">
+          <mxGeometry as="geometry" x="7" y="12" width="148" height="78" />
+        </mxCell>
+        <mxCell id="mvp-system-identity-title" value="身份与授权" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-identity" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="124" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-identity-detail-0" value="账号、组与范围" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-identity" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="124" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-onboard" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-system-modules" connectable="1">
+          <mxGeometry as="geometry" x="163" y="12" width="148" height="78" />
+        </mxCell>
+        <mxCell id="mvp-system-onboard-title" value="集群接入" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-onboard" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="124" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-onboard-detail-0" value="凭据与能力发现" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-onboard" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="124" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-diagnose" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-system-modules" connectable="1">
+          <mxGeometry as="geometry" x="319" y="12" width="148" height="78" />
+        </mxCell>
+        <mxCell id="mvp-system-diagnose-title" value="巡检与排障" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-diagnose" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="124" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-diagnose-detail-0" value="搜索、事件、日志" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-diagnose" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="124" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-collect" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-system-modules" connectable="1">
+          <mxGeometry as="geometry" x="475" y="12" width="148" height="78" />
+        </mxCell>
+        <mxCell id="mvp-system-collect-title" value="指标与告警" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-collect" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="124" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-collect-detail-0" value="采样与站内提醒" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-collect" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="124" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-publish" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-system-modules" connectable="1">
+          <mxGeometry as="geometry" x="631" y="12" width="148" height="78" />
+        </mxCell>
+        <mxCell id="mvp-system-publish-title" value="发布与回滚" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-publish" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="124" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-publish-detail-0" value="批次与运行进度" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-publish" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="124" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-shared-layer" value="共享能力" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-service" connectable="0">
+          <mxGeometry as="geometry" x="18" y="270" width="145" height="36" />
+        </mxCell>
+        <mxCell id="mvp-system-storage-access" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#C2D1D8;" vertex="1" parent="mvp-system-service" connectable="1">
+          <mxGeometry as="geometry" x="174" y="260" width="378" height="62" />
+        </mxCell>
+        <mxCell id="mvp-system-storage-access-title" value="本地存储访问" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-storage-access" connectable="0">
+          <mxGeometry as="geometry" x="13" y="8" width="352" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-storage-access-detail-0" value="事务、作用域过滤与凭据保护" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-storage-access" connectable="0">
+          <mxGeometry as="geometry" x="13" y="33" width="352" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-cluster-access" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#C2D1D8;" vertex="1" parent="mvp-system-service" connectable="1">
+          <mxGeometry as="geometry" x="582" y="260" width="378" height="62" />
+        </mxCell>
+        <mxCell id="mvp-system-cluster-access-title" value="集群访问 · client-go" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-cluster-access" connectable="0">
+          <mxGeometry as="geometry" x="13" y="8" width="352" height="22" />
+        </mxCell>
+        <mxCell id="mvp-system-cluster-access-detail-0" value="凭据、连接、限速与超时" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-cluster-access" connectable="0">
+          <mxGeometry as="geometry" x="13" y="33" width="352" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-data-layer" value="存储与外部服务" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="36" y="613" width="155" height="32" />
+        </mxCell>
+        <mxCell id="mvp-system-db" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E8F5F1;strokeColor=#92BDB3;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="200" y="603" width="378" height="76" />
+        </mxCell>
+        <mxCell id="mvp-system-db-title" value="平台 SQLite（WAL）" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-db" connectable="0">
+          <mxGeometry as="geometry" x="13" y="15" width="352" height="23" />
+        </mxCell>
+        <mxCell id="mvp-system-db-detail-0" value="账号、授权、发布记录、告警与 24 小时样本" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-db" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="352" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-clusters" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FBF3E7;strokeColor=#DAC091;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="608" y="603" width="378" height="76" />
+        </mxCell>
+        <mxCell id="mvp-system-clusters-title" value="各集群的 API Server" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-clusters" connectable="0">
+          <mxGeometry as="geometry" x="13" y="15" width="352" height="23" />
+        </mxCell>
+        <mxCell id="mvp-system-clusters-detail-0" value="资源状态、日志、历史修订与 Metrics API" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-system-clusters" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="352" height="20" />
+        </mxCell>
+        <mxCell id="mvp-system-web-http" value="HTTPS" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-web" target="mvp-system-http">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="32.5" y="-28.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-system-http-business" value="业务请求" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-http" target="mvp-system-modules">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="36.0" y="0.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-system-business-database" value="查询与记录" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.24045801526717558;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-modules" target="mvp-system-storage-access">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="44.0" y="0.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-system-business-client" value="观察与提交" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.7595419847328244;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-modules" target="mvp-system-cluster-access">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="45.0" y="0.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-system-database-file" value="本机读写" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-storage-access" target="mvp-system-db">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="39.0" y="9.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-system-client-clusters" value="HTTPS" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-system-cluster-access" target="mvp-system-clusters">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="34.0" y="9.0" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mvp-deployment" name="部署边界">
+    <mxGraphModel dx="1024" dy="585" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1024" pageHeight="585" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mvp-deployment-paper" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=none;locked=1;deletable=0;selectable=0;rounded=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1024" height="585" />
+        </mxCell>
+        <mxCell id="mvp-deployment-title" value="单实例部署边界" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="30" y="19" width="819" height="42" />
+        </mxCell>
+        <mxCell id="mvp-deployment-caption" value="管理主机承载一个平台容器。集群接入凭据仅由管理服务使用。" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="32" y="66" width="960" height="25" />
+        </mxCell>
+        <mxCell id="mvp-deployment-stage" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E4F3EF;strokeColor=none;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="882" y="28" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-deployment-stage-label" value="MVP 规划" style="text;html=0;spacing=0;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#126657;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-stage" connectable="0">
+          <mxGeometry as="geometry" x="0" y="0" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-deployment-manager" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#F5F8FA;strokeColor=#AABFCB;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="230" y="118" width="492" height="434" />
+        </mxCell>
+        <mxCell id="mvp-deployment-manager-title" value="管理主机" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-manager" connectable="0">
+          <mxGeometry as="geometry" x="18" y="13" width="450" height="28" />
+        </mxCell>
+        <mxCell id="mvp-deployment-manager-sub" value="单台主机 · 本机持久化" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-manager" connectable="0">
+          <mxGeometry as="geometry" x="18" y="47" width="455" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-external" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FBF8F2;strokeColor=#D7C7AD;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="809" y="118" width="189" height="434" />
+        </mxCell>
+        <mxCell id="mvp-deployment-external-title" value="目标集群" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-external" connectable="0">
+          <mxGeometry as="geometry" x="15" y="13" width="162" height="28" />
+        </mxCell>
+        <mxCell id="mvp-deployment-browser" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="26" y="217" width="132" height="92" />
+        </mxCell>
+        <mxCell id="mvp-deployment-browser-title" value="浏览器" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-browser" connectable="0">
+          <mxGeometry as="geometry" x="13" y="23" width="106" height="23" />
+        </mxCell>
+        <mxCell id="mvp-deployment-browser-detail-0" value="平台成员" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-browser" connectable="0">
+          <mxGeometry as="geometry" x="13" y="49" width="106" height="20" />
+        </mxCell>
+        <mxCell id="mvp-deployment-process" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="mvp-deployment-manager" connectable="1">
+          <mxGeometry as="geometry" x="22" y="88" width="448" height="116" />
+        </mxCell>
+        <mxCell id="mvp-deployment-process-title" value="平台容器 · 一个 Go 进程" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-process" connectable="0">
+          <mxGeometry as="geometry" x="13" y="22" width="422" height="25" />
+        </mxCell>
+        <mxCell id="mvp-deployment-process-detail-0" value="终止 TLS，提供页面、业务请求和日志流" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-process" connectable="0">
+          <mxGeometry as="geometry" x="13" y="50" width="422" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-process-detail-1" value="后台采样与执行发布任务" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-process" connectable="0">
+          <mxGeometry as="geometry" x="13" y="72" width="422" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-volume" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E8F5F1;strokeColor=#92BDB3;" vertex="1" parent="mvp-deployment-manager" connectable="1">
+          <mxGeometry as="geometry" x="22" y="306" width="211" height="96" />
+        </mxCell>
+        <mxCell id="mvp-deployment-volume-title" value="本机数据卷" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-volume" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="185" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-volume-detail-0" value="SQLite 数据库" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-volume" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="185" height="20" />
+        </mxCell>
+        <mxCell id="mvp-deployment-volume-detail-1" value="WAL 及相关文件" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-volume" connectable="0">
+          <mxGeometry as="geometry" x="13" y="61" width="185" height="20" />
+        </mxCell>
+        <mxCell id="mvp-deployment-keys" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#C2D1D8;" vertex="1" parent="mvp-deployment-manager" connectable="1">
+          <mxGeometry as="geometry" x="258" y="306" width="212" height="96" />
+        </mxCell>
+        <mxCell id="mvp-deployment-keys-title" value="只读密钥挂载" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-keys" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="186" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-keys-detail-0" value="应用主密钥" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-keys" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="186" height="20" />
+        </mxCell>
+        <mxCell id="mvp-deployment-keys-detail-1" value="TLS 证书与私钥" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-keys" connectable="0">
+          <mxGeometry as="geometry" x="13" y="61" width="186" height="20" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-one" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FBF3E7;strokeColor=#DAC091;" vertex="1" parent="mvp-deployment-external" connectable="1">
+          <mxGeometry as="geometry" x="14" y="82" width="161" height="94" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-one-title" value="集群 A" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-one" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="135" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-one-detail-0" value="API Server" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-one" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="135" height="19" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-one-detail-1" value="资源与 Metrics API" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-one" connectable="0">
+          <mxGeometry as="geometry" x="13" y="60" width="135" height="19" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-two" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FBF3E7;strokeColor=#DAC091;" vertex="1" parent="mvp-deployment-external" connectable="1">
+          <mxGeometry as="geometry" x="14" y="254" width="161" height="94" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-two-title" value="集群 B" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-two" connectable="0">
+          <mxGeometry as="geometry" x="13" y="16" width="135" height="22" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-two-detail-0" value="API Server" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-two" connectable="0">
+          <mxGeometry as="geometry" x="13" y="41" width="135" height="19" />
+        </mxCell>
+        <mxCell id="mvp-deployment-cluster-two-detail-1" value="资源与 Metrics API" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-deployment-cluster-two" connectable="0">
+          <mxGeometry as="geometry" x="13" y="60" width="135" height="19" />
+        </mxCell>
+        <mxCell id="mvp-deployment-browser-service" value="同源 HTTPS" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.49137931034482757;entryPerimeter=0;" edge="1" parent="1" source="mvp-deployment-browser" target="mvp-deployment-process">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0.0" y="-16.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-deployment-service-one" value="HTTPS 直连" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.29310344827586204;exitPerimeter=0;entryX=0;entryY=0.425531914893617;entryPerimeter=0;" edge="1" parent="1" source="mvp-deployment-process" target="mvp-deployment-cluster-one">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-0.5" y="-16.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-deployment-service-two" value="HTTPS" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.7758620689655172;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-deployment-process" target="mvp-deployment-cluster-two">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="766" y="296" />
+              <mxPoint x="766" y="419" />
+            </Array>
+            <mxPoint as="offset" x="26.0" y="48.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-deployment-local-volume" value="本地读写" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.23549107142857142;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-deployment-process" target="mvp-deployment-volume">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="40.5" y="-3.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-deployment-inject" value="只读注入" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.7633928571428571;entryY=1;entryPerimeter=0;" edge="1" parent="1" source="mvp-deployment-keys" target="mvp-deployment-process">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="40.0" y="-3.0" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mvp-release-dependencies" name="发布与回滚依赖">
+    <mxGraphModel dx="1040" dy="576" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="576" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mvp-release-dependencies-paper" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=none;locked=1;deletable=0;selectable=0;rounded=0;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1040" height="576" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-title" value="发布与回滚的模块依赖" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="30" y="19" width="835" height="42" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-caption" value="箭头从调用方指向依赖。计划与执行分别校验权限，提交回执和实际运行进度分开处理。" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="1" connectable="0">
+          <mxGeometry as="geometry" x="32" y="66" width="976" height="25" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-stage" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E4F3EF;strokeColor=none;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="898" y="28" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-stage-label" value="MVP 规划" style="text;html=0;spacing=0;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontColor=#126657;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-stage" connectable="0">
+          <mxGeometry as="geometry" x="0" y="0" width="110" height="30" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="30" y="276" width="192" height="90" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-title" value="发布计划" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-plan" connectable="0">
+          <mxGeometry as="geometry" x="13" y="12" width="166" height="23" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-detail-0" value="解析表单或 YAML" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-plan" connectable="0">
+          <mxGeometry as="geometry" x="13" y="38" width="166" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-detail-1" value="解析目标及资源依赖" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-plan" connectable="0">
+          <mxGeometry as="geometry" x="13" y="58" width="166" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-auth" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E8F5F1;strokeColor=#92BDB3;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="282" y="119" width="228" height="75" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-auth-title" value="当前范围授权" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-auth" connectable="0">
+          <mxGeometry as="geometry" x="13" y="14" width="202" height="23" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-auth-detail-0" value="查询账号的组与作用域" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-auth" connectable="0">
+          <mxGeometry as="geometry" x="13" y="40" width="202" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#EAF2FB;strokeColor=#ADC4DA;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="523" y="276" width="200" height="90" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-title" value="逐项执行器" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-exec" connectable="0">
+          <mxGeometry as="geometry" x="13" y="12" width="174" height="23" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-detail-0" value="发布或回滚单个目标" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-exec" connectable="0">
+          <mxGeometry as="geometry" x="13" y="38" width="174" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-detail-1" value="记录回执，跟踪进度" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-exec" connectable="0">
+          <mxGeometry as="geometry" x="13" y="58" width="174" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-batch" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#E8F5F1;strokeColor=#92BDB3;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="282" y="458" width="228" height="83" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-batch-title" value="批次存储访问" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-batch" connectable="0">
+          <mxGeometry as="geometry" x="13" y="18" width="202" height="23" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-batch-detail-0" value="读取计划，记录回执和状态" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-batch" connectable="0">
+          <mxGeometry as="geometry" x="13" y="44" width="202" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-client" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#C2D1D8;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="827" y="276" width="184" height="90" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-client-title" value="集群客户端" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-client" connectable="0">
+          <mxGeometry as="geometry" x="13" y="12" width="158" height="23" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-client-detail-0" value="写资源、读取修订" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-client" connectable="0">
+          <mxGeometry as="geometry" x="13" y="38" width="158" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-client-detail-1" value="观察实际状态" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-client" connectable="0">
+          <mxGeometry as="geometry" x="13" y="58" width="158" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-remote" value="" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;strokeWidth=1.4;container=1;collapsible=0;fillColor=#FBF3E7;strokeColor=#DAC091;" vertex="1" parent="1" connectable="1">
+          <mxGeometry as="geometry" x="827" y="458" width="184" height="83" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-remote-title" value="目标 API Server" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#173649;fontStyle=1;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-remote" connectable="0">
+          <mxGeometry as="geometry" x="13" y="19" width="158" height="22" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-remote-detail-0" value="按目标集群处理请求" style="text;html=0;spacing=0;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#496373;fontStyle=0;resizable=1;rotatable=0;" vertex="1" parent="mvp-release-dependencies-remote" connectable="0">
+          <mxGeometry as="geometry" x="13" y="44" width="158" height="20" />
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-auth" value="校验最终作用域" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-plan" target="mvp-release-dependencies-auth">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="126" y="156.5" />
+            </Array>
+            <mxPoint as="offset" x="50.75" y="-17.5" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-auth" value="写入前复核" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-exec" target="mvp-release-dependencies-auth">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="623" y="156.5" />
+            </Array>
+            <mxPoint as="offset" x="-50.0" y="-20.75" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-exec" value="受理后调度" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-plan" target="mvp-release-dependencies-exec">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="1.5" y="-17.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-plan-batch" value="持久化计划" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-plan" target="mvp-release-dependencies-batch">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="126" y="499.5" />
+            </Array>
+            <mxPoint as="offset" x="67.75" y="-17.5" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-batch" value="读取与回写" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-exec" target="mvp-release-dependencies-batch">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="623" y="499.5" />
+            </Array>
+            <mxPoint as="offset" x="-56.0" y="-7.25" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-exec-client" value="提交与核对" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-exec" target="mvp-release-dependencies-client">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0.0" y="-17.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mvp-release-dependencies-client-api" value="HTTPS" style="html=0;shadow=0;fontFamily=Microsoft YaHei;fontColor=#173649;noEdgeStyle=1;rounded=0;strokeColor=#526F80;strokeWidth=1.7;endArrow=block;endFill=1;endSize=7;fontSize=13;fontColor=#3C596B;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="mvp-release-dependencies-client" target="mvp-release-dependencies-remote">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="36.0" y="-1.0" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
